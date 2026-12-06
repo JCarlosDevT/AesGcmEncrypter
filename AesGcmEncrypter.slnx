@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AesGcmEncrypter/AesGcmEncrypter.csproj" />
+  <Project Path="AesGcmEncrypter.Tests/AesGcmEncrypter.Tests.csproj" />
+</Solution>
